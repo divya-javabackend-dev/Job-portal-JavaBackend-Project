@@ -1,0 +1,34 @@
+# =====================================================
+# FILE: .gitignore (ROOT of project)
+# CRITICAL: Prevents sensitive files from being pushed to GitHub
+# =====================================================
+
+# Application config with credentials — NEVER commit these
+src/main/resources/application.properties
+src/main/resources/application-prod.properties
+
+# Keep the template version for reference
+# (rename application.properties.example in your repo)
+
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+.env
